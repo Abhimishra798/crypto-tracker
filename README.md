@@ -1,20 +1,34 @@
-# Cryptocurrency Tracker with React JS, Material UI and Chart JS
+# Crypto Tracker
 
-## [Watch Full Tutorial on Youtube here](https://youtu.be/QA6oTpMZp84)
+A modern cryptocurrency tracking web application built using React.js. The platform provides real-time cryptocurrency prices, charts, market statistics, and detailed coin information with an interactive UI.
 
-[![crypto](https://user-images.githubusercontent.com/51760520/136682357-5d269bb9-0e36-4f26-a468-fb2963dd9468.png)](https://youtu.be/QA6oTpMZp84)
+---
 
-## Demo
-#### Here is a working live demo :  https://crypto-hunter.netlify.app/
+## Features
 
-## Built with 
+- Real-time cryptocurrency price tracking
+- Interactive charts and analytics
+- Trending cryptocurrency section
+- Responsive modern UI
+- Search and filter functionality
+- Coin detail pages
+- Market statistics dashboard
 
-- [React JS](https://reactjs.org/)
-- [Material UI](https://v4.mui.com/)
-- [Chart JS](https://reactchartjs.github.io/react-chartjs-2/#/)
+---
 
-## Made with ♥ By [Roadside Coder](https://www.youtube.com/channel/UCIPZVAwDGa-A4ZJxCBvXRuQ)
+## Tech Stack
 
-[![Piyush Agarwal](https://avatars1.githubusercontent.com/u/51760520?v=3&s=144)](https://github.com/piyush-eon)
+- React.js
+- Material UI
+- Chart.js
+- Axios
+- React Router
 
-MIT © [Piyush Agarwal ](https://github.com/piyush-eon)
+---
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Abhimishra798/crypto-tracker.git
